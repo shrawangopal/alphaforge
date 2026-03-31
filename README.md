@@ -1,27 +1,19 @@
 # AlphaForge
 
-AlphaForge is an AI-powered portfolio and risk intelligence system built in Python and Streamlit.
+AlphaForge is an AI-powered portfolio optimization and risk intelligence system designed to simulate how quantitative investment teams allocate capital.
 
-## What it does
-- downloads market data
-- builds technical features
-- predicts forward returns with machine learning
-- optimizes a portfolio using expected return and covariance
-- computes risk metrics like Sharpe ratio, VaR, expected shortfall, and max drawdown
-- compares portfolio performance against a benchmark
+## Features
+- Machine learning-based return prediction
+- Portfolio optimization using Sharpe ratio maximization
+- Risk analytics including volatility, VaR, expected shortfall, and drawdown
+- Backtesting against benchmark indices
+- Interactive dashboard for visualization
 
-## Tech stack
-- Python
-- Pandas
-- NumPy
-- yfinance
-- Scikit-learn
-- XGBoost
-- SciPy
-- Streamlit
-- Plotly
+## Tech Stack
+Python, Pandas, NumPy, Scikit-learn, XGBoost, SciPy, Streamlit
 
-## How to run
+## Purpose
+This project demonstrates the intersection of machine learning and quantitative finance, focusing on portfolio construction, risk modeling, and decision-making systems used in modern finance.
 
-```bash
-python -m venv venv
+## Status
+Work in progress — actively improving modeling, optimization, and deployment
